@@ -58,10 +58,10 @@ entries:
     translation: через; сквозь; из-за; в течение
     ipa: "/pʂɛs/"
     pos: preposition
-    tags: [a1, preposition, function_word]
-    sources: [user_vocabulary]
-    nuance: "Многозначный предлог с винительным падежом. Может означать движение через/сквозь что-то, причину «из-за», а также длительность «в течение»."
-    example: "Idę przez park. — Я иду через парк.; Przez godzinę. — В течение часа."
+    tags: [a1, preposition, function_word, address]
+    sources: [user_vocabulary, address_speech_2026_11_29]
+    nuance: "Многозначный предлог с винительным падежом. В адресах словом przez читают косую черту «/»: 12/5 = dwanaście przez pięć (дом 12, квартира 5). Первое число — numer domu / budynku, второе — numer mieszkania."
+    example: "Idę przez park. — Я иду через парк.; Przez godzinę. — В течение часа.; Adres: 12/5 — dwanaście przez pięć."
   - word: skąd
     translation: откуда
     ipa: "/skɔnt/"
