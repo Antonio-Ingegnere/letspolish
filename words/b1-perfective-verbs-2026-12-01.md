@@ -14,6 +14,8 @@ entries:
       my: "zrobimy"
       wy: "zrobicie"
       oni_one: "zrobią"
+    aspect: perfective
+    aspect_pair: "robić"
   - word: "napisać"
     translation: "написать"
     pos: verb
@@ -28,6 +30,8 @@ entries:
       my: "napiszemy"
       wy: "napiszecie"
       oni_one: "napiszą"
+    aspect: perfective
+    aspect_pair: "pisać"
   - word: "przeczytać"
     translation: "прочитать"
     pos: verb
@@ -42,6 +46,8 @@ entries:
       my: "przeczytamy"
       wy: "przeczytacie"
       oni_one: "przeczytają"
+    aspect: perfective
+    aspect_pair: "czytać"
   - word: "zapytać"
     translation: "спросить"
     pos: verb
@@ -56,6 +62,8 @@ entries:
       my: "zapytamy"
       wy: "zapytacie"
       oni_one: "zapytają"
+    aspect: perfective
+    aspect_pair: "pytać"
   - word: "odpowiedzieć"
     translation: "ответить"
     pos: verb
@@ -70,6 +78,8 @@ entries:
       my: "odpowiemy"
       wy: "odpowiecie"
       oni_one: "odpowiedzą"
+    aspect: perfective
+    aspect_pair: "odpowiadać"
   - word: "opowiedzieć"
     translation: "рассказать"
     pos: verb
@@ -84,6 +94,8 @@ entries:
       my: "opowiemy"
       wy: "opowiecie"
       oni_one: "opowiedzą"
+    aspect: perfective
+    aspect_pair: "opowiadać"
   - word: "zapłacić"
     translation: "заплатить"
     pos: verb
@@ -98,6 +110,8 @@ entries:
       my: "zapłacimy"
       wy: "zapłacicie"
       oni_one: "zapłacą"
+    aspect: perfective
+    aspect_pair: "płacić"
   - word: "sprzedać"
     translation: "продать"
     pos: verb
@@ -112,6 +126,8 @@ entries:
       my: "sprzedamy"
       wy: "sprzedacie"
       oni_one: "sprzedają"
+    aspect: perfective
+    aspect_pair: "sprzedawać"
   - word: "zjeść"
     translation: "съесть"
     pos: verb
@@ -126,6 +142,8 @@ entries:
       my: "zjemy"
       wy: "zjecie"
       oni_one: "zjedzą"
+    aspect: perfective
+    aspect_pair: "jeść"
   - word: "wypić"
     translation: "выпить"
     pos: verb
@@ -140,6 +158,8 @@ entries:
       my: "wypijemy"
       wy: "wypijecie"
       oni_one: "wypiją"
+    aspect: perfective
+    aspect_pair: "pić"
   - word: "ugotować"
     translation: "приготовить; сварить"
     pos: verb
@@ -154,6 +174,8 @@ entries:
       my: "ugotujemy"
       wy: "ugotujecie"
       oni_one: "ugotują"
+    aspect: perfective
+    aspect_pair: "gotować"
   - word: "wziąć"
     translation: "взять"
     pos: verb
@@ -168,6 +190,8 @@ entries:
       my: "weźmiemy"
       wy: "weźmiecie"
       oni_one: "wezmą"
+    aspect: perfective
+    aspect_pair: "brać"
   - word: "dać"
     translation: "дать"
     pos: verb
@@ -182,6 +206,8 @@ entries:
       my: "damy"
       wy: "dacie"
       oni_one: "dadzą"
+    aspect: perfective
+    aspect_pair: "dawać"
   - word: "zacząć"
     translation: "начать"
     pos: verb
@@ -196,6 +222,8 @@ entries:
       my: "zaczniemy"
       wy: "zaczniecie"
       oni_one: "zaczną"
+    aspect: perfective
+    aspect_pair: "zaczynać"
   - word: "skończyć"
     translation: "закончить"
     pos: verb
@@ -210,6 +238,8 @@ entries:
       my: "skończymy"
       wy: "skończycie"
       oni_one: "skończą"
+    aspect: perfective
+    aspect_pair: "kończyć"
   - word: "otworzyć"
     translation: "открыть"
     pos: verb
@@ -224,6 +254,8 @@ entries:
       my: "otworzymy"
       wy: "otworzycie"
       oni_one: "otworzą"
+    aspect: perfective
+    aspect_pair: "otwierać"
   - word: "zamknąć"
     translation: "закрыть"
     pos: verb
@@ -238,6 +270,8 @@ entries:
       my: "zamkniemy"
       wy: "zamkniecie"
       oni_one: "zamkną"
+    aspect: perfective
+    aspect_pair: "zamykać"
   - word: "wybrać"
     translation: "выбрать"
     pos: verb
@@ -252,6 +286,8 @@ entries:
       my: "wybierzemy"
       wy: "wybierzecie"
       oni_one: "wybiorą"
+    aspect: perfective
+    aspect_pair: "wybierać"
   - word: "obejrzeć"
     translation: "посмотреть"
     pos: verb
@@ -266,6 +302,8 @@ entries:
       my: "obejrzymy"
       wy: "obejrzycie"
       oni_one: "obejrzą"
+    aspect: perfective
+    aspect_pair: "oglądać"
   - word: "spotkać się"
     translation: "встретиться"
     pos: verb
@@ -280,6 +318,8 @@ entries:
       my: "spotkamy się"
       wy: "spotkacie się"
       oni_one: "spotkają się"
+    aspect: perfective
+    aspect_pair: "spotykać się"
   - word: "przygotować"
     translation: "приготовить; подготовить"
     pos: verb
@@ -294,6 +334,8 @@ entries:
       my: "przygotujemy"
       wy: "przygotujecie"
       oni_one: "przygotują"
+    aspect: perfective
+    aspect_pair: "przygotowywać"
   - word: "sprawdzić"
     translation: "проверить"
     pos: verb
@@ -308,6 +350,8 @@ entries:
       my: "sprawdzimy"
       wy: "sprawdzicie"
       oni_one: "sprawdzą"
+    aspect: perfective
+    aspect_pair: "sprawdzać"
   - word: "zmienić"
     translation: "изменить"
     pos: verb
@@ -322,6 +366,8 @@ entries:
       my: "zmienimy"
       wy: "zmienicie"
       oni_one: "zmienią"
+    aspect: perfective
+    aspect_pair: "zmieniać"
   - word: "rozwiązać"
     translation: "решить"
     pos: verb
@@ -336,6 +382,8 @@ entries:
       my: "rozwiążemy"
       wy: "rozwiążecie"
       oni_one: "rozwiążą"
+    aspect: perfective
+    aspect_pair: "rozwiązywać"
   - word: "nauczyć się"
     translation: "научиться; выучить"
     pos: verb
@@ -350,6 +398,8 @@ entries:
       my: "nauczymy się"
       wy: "nauczycie się"
       oni_one: "nauczą się"
+    aspect: perfective
+    aspect_pair: "uczyć się"
   - word: "wysłać"
     translation: "отправить"
     pos: verb
@@ -364,6 +414,8 @@ entries:
       my: "wyślemy"
       wy: "wyślecie"
       oni_one: "wyślą"
+    aspect: perfective
+    aspect_pair: "wysyłać"
   - word: "wypełnić"
     translation: "заполнить"
     pos: verb
@@ -378,6 +430,8 @@ entries:
       my: "wypełnimy"
       wy: "wypełnicie"
       oni_one: "wypełnią"
+    aspect: perfective
+    aspect_pair: "wypełniać"
   - word: "wrócić"
     translation: "вернуться"
     pos: verb
@@ -392,6 +446,8 @@ entries:
       my: "wrócimy"
       wy: "wrócicie"
       oni_one: "wrócą"
+    aspect: perfective
+    aspect_pair: "wracać"
   - word: "przygotowywać"
     translation: "готовить; подготавливать (несовершенный вид)"
     pos: verb
@@ -406,6 +462,8 @@ entries:
       my: "przygotowujemy"
       wy: "przygotowujecie"
       oni_one: "przygotowują"
+    aspect: imperfective
+    aspect_pair: "przygotować"
 ---
 
 # B1 aspect pairs: new perfective verbs
