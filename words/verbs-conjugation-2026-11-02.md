@@ -29,7 +29,8 @@ entries:
       my: piszemy
       wy: piszecie
       oni_one: piszą
-
+    aspect: imperfective
+    aspect_pair: "napisać"
   - word: gotować
     translation: готовить; варить
     ipa: "/ɡɔˈtɔvat͡ɕ/"
@@ -44,7 +45,8 @@ entries:
       my: gotujemy
       wy: gotujecie
       oni_one: gotują
-
+    aspect: imperfective
+    aspect_pair: "ugotować"
   - word: studiować
     translation: учиться в вузе; изучать
     ipa: "/stuˈdjɔvat͡ɕ/"
