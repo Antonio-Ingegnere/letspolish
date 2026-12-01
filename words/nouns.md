@@ -28,13 +28,6 @@ entries:
     gender: f
     tags: [a1, noun]
     sources: [alphabet_p8]
-  - word: rower
-    translation: велосипед
-    ipa: "/ˈrɔvɛr/"
-    pos: noun
-    gender: m
-    tags: [a1, noun]
-    sources: [alphabet_p8]
   - word: Rzym
     translation: Рим
     ipa: "/ʐɨm/"
@@ -86,13 +79,6 @@ entries:
     tags: [a1, noun]
     sources: [alphabet_p8]
     example: "iść do kina — идти в кино"
-  - word: teatr
-    translation: театр
-    ipa: "/ˈtɛatr/"
-    pos: noun
-    gender: m
-    tags: [a1, noun]
-    sources: [alphabet_p8]
   - word: plan
     translation: план
     ipa: "/plan/"
@@ -510,12 +496,6 @@ entries:
     gender: f
     tags: [a1, noun, profession]
     sources: [workbook_p85]
-  - word: poetka
-    translation: поэтесса
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p85]
   - word: pianistka
     translation: пианистка
     pos: noun
@@ -524,12 +504,6 @@ entries:
     sources: [workbook_p85]
   - word: piosenkarka
     translation: певица
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p85]
-  - word: dziennikarka
-    translation: журналистка
     pos: noun
     gender: f
     tags: [a1, noun, profession]
