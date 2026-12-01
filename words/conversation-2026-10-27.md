@@ -77,6 +77,8 @@ entries:
       my: "uczymy się"
       wy: "uczycie się"
       oni_one: "uczą się"
+    aspect: imperfective
+    aspect_pair: "nauczyć się"
   - word: aktywny
     translation: активный
     ipa: "/akˈtɨvnɨ/"
@@ -379,6 +381,8 @@ entries:
       my: "robimy"
       wy: "robicie"
       oni_one: "robią"
+    aspect: imperfective
+    aspect_pair: "zrobić"
   - word: auto
     translation: автомобиль; машина
     ipa: "/ˈau̯tɔ/"
