@@ -81,7 +81,7 @@ entries:
     translation: говорить
     ipa: "/ˈmuvit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent, b1, b1_core]
+    tags: [a1, verb, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Ona mówi po hiszpańsku. — Она говорит по-испански."
     present:
@@ -95,7 +95,7 @@ entries:
     translation: читать
     ipa: "/ˈt͡ʂɨtat͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent, b1, b1_core]
+    tags: [a1, verb, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Ona lubi czytać. — Она любит читать."
     present:
