@@ -81,18 +81,30 @@ entries:
     translation: говорить
     ipa: "/ˈmuvit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Ona mówi po hiszpańsku. — Она говорит по-испански."
-
+    present:
+      ja: "mówię"
+      ty: "mówisz"
+      on_ona_ono: "mówi"
+      my: "mówimy"
+      wy: "mówicie"
+      oni_one: "mówią"
   - word: czytać
     translation: читать
     ipa: "/ˈt͡ʂɨtat͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Ona lubi czytać. — Она любит читать."
-
+    present:
+      ja: "czytam"
+      ty: "czytasz"
+      on_ona_ono: "czyta"
+      my: "czytamy"
+      wy: "czytacie"
+      oni_one: "czytają"
   - word: dziewczyna
     translation: девушка; девочка
     ipa: "/d͡ʑɛfˈt͡ʂɨna/"
@@ -107,9 +119,16 @@ entries:
     translation: гулять; прогуливаться
     ipa: "/spat͡sɛˈrɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, activity, recent]
-    sources: [conversation_2026_10_28]
+    tags: [a1, verb, activity, recent, b1, b1_core]
+    sources: [conversation_2026_10_28, b1_verb_curriculum_2026_12_01]
     example: "Lubię spacerować po parku. — Я люблю гулять по парку."
+    present:
+      ja: "spaceruję"
+      ty: "spacerujesz"
+      on_ona_ono: "spaceruje"
+      my: "spacerujemy"
+      wy: "spacerujecie"
+      oni_one: "spacerują"
 ---
 
 # Recent conversation vocabulary — late 2026-10-27
