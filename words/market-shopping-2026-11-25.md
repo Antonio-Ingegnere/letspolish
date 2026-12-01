@@ -588,9 +588,16 @@ entries:
     translation: "мочь; иметь возможность"
     ipa: "/mut͡s/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Mogą być żółte. — Жёлтые тоже подойдут."
+    present:
+      ja: "mogę"
+      ty: "możesz"
+      on_ona_ono: "może"
+      my: "możemy"
+      wy: "możecie"
+      oni_one: "mogą"
   - word: "podać"
     translation: "подать; передать"
     ipa: "/ˈpɔdat͡ɕ/"
@@ -602,30 +609,58 @@ entries:
     translation: "стоить"
     ipa: "/kɔʂˈtɔvat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Ile kosztuje? — Сколько стоит?"
+    present:
+      ja: "kosztuję"
+      ty: "kosztujesz"
+      on_ona_ono: "kosztuje"
+      my: "kosztujemy"
+      wy: "kosztujecie"
+      oni_one: "kosztują"
   - word: "kupić"
     translation: "купить (совершенный вид)"
     ipa: "/ˈkupit͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Na targu kupisz warzywa. — На рынке купишь овощи."
+    future:
+      ja: "kupię"
+      ty: "kupisz"
+      on_ona_ono: "kupi"
+      my: "kupimy"
+      wy: "kupicie"
+      oni_one: "kupią"
   - word: "kupować"
     translation: "покупать (несовершенный вид)"
     ipa: "/kuˈpɔvat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Kupuję owoce. — Я покупаю фрукты."
+    present:
+      ja: "kupuję"
+      ty: "kupujesz"
+      on_ona_ono: "kupuje"
+      my: "kupujemy"
+      wy: "kupujecie"
+      oni_one: "kupują"
   - word: "sprzedawać"
     translation: "продавать"
     ipa: "/spʂɛˈdavat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Ta pani sprzedaje pieczywo. — Эта женщина продаёт выпечку."
+    present:
+      ja: "sprzedaję"
+      ty: "sprzedajesz"
+      on_ona_ono: "sprzedaje"
+      my: "sprzedajemy"
+      wy: "sprzedajecie"
+      oni_one: "sprzedają"
   - word: "pojawiać się"
     translation: "появляться"
     ipa: "/pɔˈjavljat͡ɕ ɕɛ/"
@@ -637,23 +672,44 @@ entries:
     translation: "помнить"
     ipa: "/paˈmjɛntat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Pamiętaj o gotówce! — Не забудь про наличные!"
+    present:
+      ja: "pamiętam"
+      ty: "pamiętasz"
+      on_ona_ono: "pamięta"
+      my: "pamiętamy"
+      wy: "pamiętacie"
+      oni_one: "pamiętają"
   - word: "płacić"
     translation: "платить"
     ipa: "/ˈpwat͡ɕit͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Na targu płaci się gotówką. — На рынке платят наличными."
+    present:
+      ja: "płacę"
+      ty: "płacisz"
+      on_ona_ono: "płaci"
+      my: "płacimy"
+      wy: "płacicie"
+      oni_one: "płacą"
   - word: "jeździć"
     translation: "ездить (регулярно; разными поездками)"
     ipa: "/ˈjɛʑd͡ʑit͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "W sezonie jeżdżę na rynek. — В сезон езжу на рынок."
+    present:
+      ja: "jeżdżę"
+      ty: "jeździsz"
+      on_ona_ono: "jeździ"
+      my: "jeździmy"
+      wy: "jeździcie"
+      oni_one: "jeżdżą"
   - word: "zaglądać"
     translation: "заглядывать; заходить ненадолго"
     ipa: "/zaˈɡlɔndat͡ɕ/"
@@ -686,16 +742,30 @@ entries:
     translation: "брать"
     ipa: "/brat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Czasami biorę też mleko. — Иногда беру ещё и молоко."
+    present:
+      ja: "biorę"
+      ty: "bierzesz"
+      on_ona_ono: "bierze"
+      my: "bierzemy"
+      wy: "bierzecie"
+      oni_one: "biorą"
   - word: "bać się"
     translation: "бояться"
     ipa: "/bat͡ɕ ɕɛ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Bałbym się kupować nieprzebadany nabiał. — Я бы побоялся покупать непроверенные молочные продукты."
+    present:
+      ja: "boję się"
+      ty: "boisz się"
+      on_ona_ono: "boi się"
+      my: "boimy się"
+      wy: "boicie się"
+      oni_one: "boją się"
   - word: "wyrabiać"
     translation: "изготавливать; производить вручную"
     ipa: "/vɨˈrabjat͡ɕ/"
@@ -707,16 +777,30 @@ entries:
     translation: "получить; достать"
     ipa: "/ˈdɔstat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Takich produktów nie dostaniesz w sklepie. — Такие продукты не достанешь в магазине."
+    future:
+      ja: "dostanę"
+      ty: "dostaniesz"
+      on_ona_ono: "dostanie"
+      my: "dostaniemy"
+      wy: "dostaniecie"
+      oni_one: "dostaną"
   - word: "dziękować"
     translation: "благодарить"
     ipa: "/d͡ʑɛŋˈkɔvat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook]
-    sources: [market_dialog_and_stories_2026_11_25]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Dziękuję! — Спасибо!"
+    present:
+      ja: "dziękuję"
+      ty: "dziękujesz"
+      on_ona_ono: "dziękuje"
+      my: "dziękujemy"
+      wy: "dziękujecie"
+      oni_one: "dziękują"
   - word: "czasami"
     translation: "иногда; временами"
     ipa: "/t͡ʂaˈsami/"
