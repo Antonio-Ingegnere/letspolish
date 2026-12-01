@@ -633,6 +633,8 @@ entries:
       my: "kupimy"
       wy: "kupicie"
       oni_one: "kupią"
+    aspect: perfective
+    aspect_pair: "kupować"
   - word: "kupować"
     translation: "покупать (несовершенный вид)"
     ipa: "/kuˈpɔvat͡ɕ/"
@@ -647,6 +649,8 @@ entries:
       my: "kupujemy"
       wy: "kupujecie"
       oni_one: "kupują"
+    aspect: imperfective
+    aspect_pair: "kupić"
   - word: "sprzedawać"
     translation: "продавать"
     ipa: "/spʂɛˈdavat͡ɕ/"
@@ -661,6 +665,8 @@ entries:
       my: "sprzedajemy"
       wy: "sprzedajecie"
       oni_one: "sprzedają"
+    aspect: imperfective
+    aspect_pair: "sprzedać"
   - word: "pojawiać się"
     translation: "появляться"
     ipa: "/pɔˈjavljat͡ɕ ɕɛ/"
@@ -696,6 +702,8 @@ entries:
       my: "płacimy"
       wy: "płacicie"
       oni_one: "płacą"
+    aspect: imperfective
+    aspect_pair: "zapłacić"
   - word: "jeździć"
     translation: "ездить (регулярно; разными поездками)"
     ipa: "/ˈjɛʑd͡ʑit͡ɕ/"
@@ -752,6 +760,8 @@ entries:
       my: "bierzemy"
       wy: "bierzecie"
       oni_one: "biorą"
+    aspect: imperfective
+    aspect_pair: "wziąć"
   - word: "bać się"
     translation: "бояться"
     ipa: "/bat͡ɕ ɕɛ/"
@@ -787,6 +797,8 @@ entries:
       my: "dostaniemy"
       wy: "dostaniecie"
       oni_one: "dostaną"
+    aspect: perfective
+    aspect_pair: "dostawać"
   - word: "dziękować"
     translation: "благодарить"
     ipa: "/d͡ʑɛŋˈkɔvat͡ɕ/"
