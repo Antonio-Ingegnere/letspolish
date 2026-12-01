@@ -37,28 +37,46 @@ entries:
     translation: любить; нравиться
     ipa: "/ˈlubit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     nuance: "Обычное «любить/нравиться»: lubić kawę, lubić muzykę."
     example: "Ona lubi kawę. — Она любит кофе."
-
+    present:
+      ja: "lubię"
+      ty: "lubisz"
+      on_ona_ono: "lubi"
+      my: "lubimy"
+      wy: "lubicie"
+      oni_one: "lubią"
   - word: kochać
     translation: любить
     ipa: "/ˈkɔxat͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     nuance: "Сильное эмоциональное «любить», особенно о людях."
     example: "Ona kocha swoją rodzinę. — Она любит свою семью."
-
+    present:
+      ja: "kocham"
+      ty: "kochasz"
+      on_ona_ono: "kocha"
+      my: "kochamy"
+      wy: "kochacie"
+      oni_one: "kochają"
   - word: uczyć się
     translation: учиться; изучать
     ipa: "/ˈut͡ʂɨt͡ɕ ɕɛ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Uczę się polskiego. — Я учу польский."
-
+    present:
+      ja: "uczę się"
+      ty: "uczysz się"
+      on_ona_ono: "uczy się"
+      my: "uczymy się"
+      wy: "uczycie się"
+      oni_one: "uczą się"
   - word: aktywny
     translation: активный
     ipa: "/akˈtɨvnɨ/"
@@ -121,10 +139,16 @@ entries:
     translation: ходить
     ipa: "/ˈxɔd͡ʑit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Lubi chodzić do szkoły. — Она любит ходить в школу."
-
+    present:
+      ja: "chodzę"
+      ty: "chodzisz"
+      on_ona_ono: "chodzi"
+      my: "chodzimy"
+      wy: "chodzicie"
+      oni_one: "chodzą"
   - word: graficzka
     translation: графический дизайнер; художница-график
     ipa: "/ɡraˈfit͡ʂka/"
@@ -331,18 +355,30 @@ entries:
     translation: слушать
     ipa: "/ˈswuxat͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Lubi słuchać muzyki. — Он любит слушать музыку."
-
+    present:
+      ja: "słucham"
+      ty: "słuchasz"
+      on_ona_ono: "słucha"
+      my: "słuchamy"
+      wy: "słuchacie"
+      oni_one: "słuchają"
   - word: robić
     translation: делать
     ipa: "/ˈrɔbit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent]
-    sources: [conversation_2026_10_27]
+    tags: [a1, verb, recent, b1, b1_core]
+    sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Co robi? — Что он делает?"
-
+    present:
+      ja: "robię"
+      ty: "robisz"
+      on_ona_ono: "robi"
+      my: "robimy"
+      wy: "robicie"
+      oni_one: "robią"
   - word: auto
     translation: автомобиль; машина
     ipa: "/ˈau̯tɔ/"
