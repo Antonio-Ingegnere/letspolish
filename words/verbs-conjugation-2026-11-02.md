@@ -19,8 +19,8 @@ entries:
     translation: писать
     ipa: "/ˈpisat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent]
-    sources: [conversation_2026_11_02]
+    tags: [a1, verb, present, recent, b1, b1_core]
+    sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Piszę wiadomość. — Я пишу сообщение."
     present:
       ja: piszę
@@ -34,8 +34,8 @@ entries:
     translation: готовить; варить
     ipa: "/ɡɔˈtɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent]
-    sources: [conversation_2026_11_02]
+    tags: [a1, verb, present, recent, b1, b1_core]
+    sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Gotuję obiad. — Я готовлю обед."
     present:
       ja: gotuję
@@ -49,8 +49,8 @@ entries:
     translation: учиться в вузе; изучать
     ipa: "/stuˈdjɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent]
-    sources: [conversation_2026_11_02]
+    tags: [a1, verb, present, recent, b1, b1_core]
+    sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Studiuję informatykę. — Я изучаю информатику в вузе."
     present:
       ja: studiuję
@@ -64,8 +64,8 @@ entries:
     translation: путешествовать
     ipa: "/pɔdruˈʐɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent]
-    sources: [conversation_2026_11_02]
+    tags: [a1, verb, present, recent, b1, b1_core]
+    sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Lubię podróżować. — Я люблю путешествовать."
     present:
       ja: podróżuję
