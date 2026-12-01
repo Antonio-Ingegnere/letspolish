@@ -141,9 +141,16 @@ entries:
   - word: interesować się
     translation: интересоваться
     pos: verb
-    tags: [a1, verb, instrumental]
-    sources: [workbook_p87]
+    tags: [a1, verb, instrumental, b1, b1_core]
+    sources: [workbook_p87, b1_verb_curriculum_2026_12_01]
     nuance: "interesować się + narzędnik"
+    present:
+      ja: "interesuję się"
+      ty: "interesujesz się"
+      on_ona_ono: "interesuje się"
+      my: "interesujemy się"
+      wy: "interesujecie się"
+      oni_one: "interesują się"
   - word: zajmować się
     translation: заниматься
     pos: verb
