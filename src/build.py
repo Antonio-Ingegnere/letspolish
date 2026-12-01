@@ -16,6 +16,7 @@ DIST_DIR = ROOT / "dist"
 MODEL_ID = 1742031102
 # Separate model for typed present-tense conjugation drills.
 CONJUGATION_MODEL_ID = 1742031103
+FUTURE_CONJUGATION_MODEL_ID = 1742031104
 DECK_ID = 2059400110
 
 FIELDS = [
@@ -116,6 +117,21 @@ CONJUGATION_MODEL = genanki.Model(
     css=CSS,
 )
 
+FUTURE_CONJUGATION_MODEL = genanki.Model(
+    FUTURE_CONJUGATION_MODEL_ID,
+    "LetsPolish Future Conjugation v1",
+    fields=CONJUGATION_FIELDS,
+    templates=[
+        {
+            **template,
+            "name": "Future tense → type form",
+            "qfmt": template["qfmt"].replace("Настоящее время", "Будущее время"),
+        }
+        for template in CONJUGATION_TEMPLATES
+    ],
+    css=CSS,
+)
+
 PRESENT_PERSONS = [
     ("ja", "ja"),
     ("ty", "ty"),
@@ -152,8 +168,10 @@ def normalize_entry(raw: dict, source_body: str = "", source_file: str = "") -> 
         tags = [tags]
 
     present = raw.get("present", {}) or {}
-    if present and not isinstance(present, dict):
-        raise ValueError(f"present must be a mapping ({source_file}, {word!r})")
+    future = raw.get("future", {}) or {}
+    for tense, forms in (("present", present), ("future", future)):
+        if forms and not isinstance(forms, dict):
+            raise ValueError(f"{tense} must be a mapping ({source_file}, {word!r})")
 
     return {
         "word": word,
@@ -169,6 +187,7 @@ def normalize_entry(raw: dict, source_body: str = "", source_file: str = "") -> 
         "tags": [str(tag) for tag in tags],
         "sources": raw.get("sources", []) or [],
         "present": {str(k): str(v).strip() for k, v in present.items()},
+        "future": {str(k): str(v).strip() for k, v in future.items()},
         "source_file": source_file,
     }
 
@@ -198,24 +217,24 @@ def load_entries() -> Iterable[dict]:
             yield entry
 
 
-def validate_present(entry: dict) -> None:
-    present = entry["present"]
-    if not present:
+def validate_forms(entry: dict, tense: str) -> None:
+    forms = entry[tense]
+    if not forms:
         return
 
     expected = {key for key, _ in PRESENT_PERSONS}
-    actual = set(present)
+    actual = set(forms)
     if actual != expected:
         missing = sorted(expected - actual)
         extra = sorted(actual - expected)
         raise ValueError(
-            f"Invalid present conjugation for {entry['word']!r}: "
+            f"Invalid {tense} conjugation for {entry['word']!r}: "
             f"missing={missing}, extra={extra}"
         )
 
-    empty = [key for key, _ in PRESENT_PERSONS if not present[key]]
+    empty = [key for key, _ in PRESENT_PERSONS if not forms[key]]
     if empty:
-        raise ValueError(f"Empty present forms for {entry['word']!r}: {empty}")
+        raise ValueError(f"Empty {tense} forms for {entry['word']!r}: {empty}")
 
 
 def main() -> None:
@@ -245,25 +264,29 @@ def main() -> None:
         deck.add_note(note)
         lexical_count += 1
 
-        validate_present(entry)
-        if entry["present"]:
-            for person_key, person_label in PRESENT_PERSONS:
-                form = entry["present"][person_key]
-                conjugation_note = genanki.Note(
-                    model=CONJUGATION_MODEL,
-                    fields=[
-                        entry["word"],
-                        entry["translation"],
-                        person_label,
-                        form,
-                    ],
-                    tags=entry["tags"] + ["grammar", "present_conjugation"],
-                    guid=genanki.guid_for(
-                        "pl-present-conjugation", entry["word"], person_key
-                    ),
-                )
-                deck.add_note(conjugation_note)
-                conjugation_count += 1
+        for tense, model, tag, guid_prefix in (
+            ("present", CONJUGATION_MODEL, "present_conjugation", "pl-present-conjugation"),
+            ("future", FUTURE_CONJUGATION_MODEL, "future_conjugation", "pl-future-conjugation"),
+        ):
+            validate_forms(entry, tense)
+            if entry[tense]:
+                for person_key, person_label in PRESENT_PERSONS:
+                    form = entry[tense][person_key]
+                    conjugation_note = genanki.Note(
+                        model=model,
+                        fields=[
+                            entry["word"],
+                            entry["translation"],
+                            person_label,
+                            form,
+                        ],
+                        tags=entry["tags"] + ["grammar", tag],
+                        guid=genanki.guid_for(
+                            guid_prefix, entry["word"], person_key
+                        ),
+                    )
+                    deck.add_note(conjugation_note)
+                    conjugation_count += 1
 
         if entry["audio_name"]:
             media_path = MEDIA_DIR / entry["audio_name"]
