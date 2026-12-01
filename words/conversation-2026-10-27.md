@@ -141,7 +141,7 @@ entries:
     translation: ходить
     ipa: "/ˈxɔd͡ʑit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent, b1, b1_core]
+    tags: [a1, verb, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Lubi chodzić do szkoły. — Она любит ходить в школу."
     present:
@@ -357,7 +357,7 @@ entries:
     translation: слушать
     ipa: "/ˈswuxat͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent, b1, b1_core]
+    tags: [a1, verb, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Lubi słuchać muzyki. — Он любит слушать музыку."
     present:
@@ -371,7 +371,7 @@ entries:
     translation: делать
     ipa: "/ˈrɔbit͡ɕ/"
     pos: verb
-    tags: [a1, verb, recent, b1, b1_core]
+    tags: [a1, verb, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_10_27, b1_verb_curriculum_2026_12_01]
     example: "Co robi? — Что он делает?"
     present:
