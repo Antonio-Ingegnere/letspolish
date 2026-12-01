@@ -56,13 +56,6 @@ entries:
     gender: m
     tags: [a1, noun, transport]
     sources: [workbook_transport]
-  - word: samochód
-    translation: автомобиль; машина
-    ipa: "/saˈmɔxut/"
-    pos: noun
-    gender: m
-    tags: [a1, noun, transport]
-    sources: [workbook_transport]
   - word: samolot
     translation: самолёт
     ipa: "/saˈmɔlɔt/"
