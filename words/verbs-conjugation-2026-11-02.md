@@ -19,7 +19,7 @@ entries:
     translation: писать
     ipa: "/ˈpisat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent, b1, b1_core]
+    tags: [a1, verb, present, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Piszę wiadomość. — Я пишу сообщение."
     present:
@@ -35,7 +35,7 @@ entries:
     translation: готовить; варить
     ipa: "/ɡɔˈtɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, present, recent, b1, b1_core]
+    tags: [a1, verb, present, recent, b1, b1_core, b1_priority1]
     sources: [conversation_2026_11_02, b1_verb_curriculum_2026_12_01]
     example: "Gotuję obiad. — Я готовлю обед."
     present:
