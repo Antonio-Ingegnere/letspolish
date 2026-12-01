@@ -588,7 +588,7 @@ entries:
     translation: "мочь; иметь возможность"
     ipa: "/mut͡s/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core, b1_priority1]
     sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Mogą być żółte. — Жёлтые тоже подойдут."
     present:
@@ -678,7 +678,7 @@ entries:
     translation: "помнить"
     ipa: "/paˈmjɛntat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core, b1_priority1]
     sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Pamiętaj o gotówce! — Не забудь про наличные!"
     present:
@@ -708,7 +708,7 @@ entries:
     translation: "ездить (регулярно; разными поездками)"
     ipa: "/ˈjɛʑd͡ʑit͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core, b1_priority1]
     sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "W sezonie jeżdżę na rynek. — В сезон езжу на рынок."
     present:
@@ -803,7 +803,7 @@ entries:
     translation: "благодарить"
     ipa: "/d͡ʑɛŋˈkɔvat͡ɕ/"
     pos: verb
-    tags: [a1, a2, verb, market, workbook, b1, b1_core]
+    tags: [a1, a2, verb, market, workbook, b1, b1_core, b1_priority1]
     sources: [market_dialog_and_stories_2026_11_25, b1_verb_curriculum_2026_12_01]
     example: "Dziękuję! — Спасибо!"
     present:
