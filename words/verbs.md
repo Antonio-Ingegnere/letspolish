@@ -4,11 +4,17 @@ entries:
     translation: быть
     ipa: "/bɨt͡ɕ/"
     pos: verb
-    tags: [a1, core, verb, byc]
-    sources: [alphabet_p8, topic_byc_present]
+    tags: [a1, core, verb, byc, b1, b1_core]
+    sources: [alphabet_p8, topic_byc_present, b1_verb_curriculum_2026_12_01]
     nuance: "Базовый неправильный глагол «быть». Настоящее время: jestem, jesteś, jest, jesteśmy, jesteście, są."
     example: "Jestem w domu. — Я дома."
-
+    present:
+      ja: "jestem"
+      ty: "jesteś"
+      on_ona_ono: "jest"
+      my: "jesteśmy"
+      wy: "jesteście"
+      oni_one: "są"
   - word: jestem
     translation: я есть; я являюсь; я нахожусь
     ipa: "/ˈjɛstɛm/"
@@ -67,8 +73,8 @@ entries:
     translation: жить; проживать
     ipa: "/ˈmjɛʂkat͡ɕ/"
     pos: verb
-    tags: [a1, core, verb, conjugation_m_sz, present]
-    sources: [topic_conjugation_m_sz]
+    tags: [a1, core, verb, conjugation_m_sz, present, b1, b1_core]
+    sources: [topic_conjugation_m_sz, b1_verb_curriculum_2026_12_01]
     nuance: "Глагол типа -m, -sz. Настоящее время: mieszkam, mieszkasz, mieszka, mieszkamy, mieszkacie, mieszkają."
     example: "Mieszkam w Gdańsku. — Я живу в Гданьске."
     present:
@@ -99,8 +105,8 @@ entries:
     translation: понимать
     ipa: "/rɔˈzumjɛt͡ɕ/"
     pos: verb
-    tags: [a1, core, verb, conjugation_m_sz, present]
-    sources: [topic_conjugation_m_sz]
+    tags: [a1, core, verb, conjugation_m_sz, present, b1, b1_core]
+    sources: [topic_conjugation_m_sz, b1_verb_curriculum_2026_12_01]
     nuance: "Глагол типа -m, -sz: rozumiem, rozumiesz."
     example: "Rozumiem po polsku. — Я понимаю по-польски."
     present:
@@ -115,8 +121,8 @@ entries:
     translation: иметь
     ipa: "/mjɛt͡ɕ/"
     pos: verb
-    tags: [a1, core, verb, conjugation_m_sz, present]
-    sources: [topic_conjugation_m_sz]
+    tags: [a1, core, verb, conjugation_m_sz, present, b1, b1_core]
+    sources: [topic_conjugation_m_sz, b1_verb_curriculum_2026_12_01]
     nuance: "Относится к типу -m, -sz, но основа настоящего времени ma-: mam, masz, ma, mamy, macie, mają."
     example: "Mam czas. — У меня есть время."
     present:
@@ -146,8 +152,8 @@ entries:
   - word: jeść
     translation: есть; принимать пищу
     pos: verb
-    tags: [a1, core, verb, present, irregular]
-    sources: [chat_2026_11_23]
+    tags: [a1, core, verb, present, irregular, b1, b1_core]
+    sources: [chat_2026_11_23, b1_verb_curriculum_2026_12_01]
     nuance: "Настоящее время: jem, jesz, je, jemy, jecie, jedzą."
     example: "Lubię jeść kaszę. — Я люблю есть кашу."
     present:
@@ -190,8 +196,15 @@ entries:
     translation: работать
     ipa: "/praˈt͡sɔvat͡ɕ/"
     pos: verb
-    tags: [a1, verb, pronunciation]
-    sources: [alphabet_p8]
+    tags: [a1, verb, pronunciation, b1, b1_core]
+    sources: [alphabet_p8, b1_verb_curriculum_2026_12_01]
+    present:
+      ja: "pracuję"
+      ty: "pracujesz"
+      on_ona_ono: "pracuje"
+      my: "pracujemy"
+      wy: "pracujecie"
+      oni_one: "pracują"
   - word: płoszę
     translation: пугаю; вспугиваю
     ipa: "/ˈpwɔʂɛ/"
@@ -212,9 +225,16 @@ entries:
     translation: пить
     ipa: "/pit͡ɕ/"
     pos: verb
-    tags: [a1, verb, pronunciation]
-    sources: [t1_1b, t2_1b]
+    tags: [a1, verb, pronunciation, b1, b1_core]
+    sources: [t1_1b, t2_1b, b1_verb_curriculum_2026_12_01]
     example: "Pić wodę. — Пить воду."
+    present:
+      ja: "piję"
+      ty: "pijesz"
+      on_ona_ono: "pije"
+      my: "pijemy"
+      wy: "pijecie"
+      oni_one: "piją"
   - word: bić
     translation: бить; ударять
     ipa: "/bit͡ɕ/"
