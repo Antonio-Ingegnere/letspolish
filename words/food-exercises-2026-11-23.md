@@ -237,14 +237,6 @@ entries:
     sources: [worksheet_food_exercises_2026_11_23]
     nuance: "Винительный падеж: zupa → zupę."
     example: "Zupę jemy na pierwsze danie. — Суп едим на первое блюдо."
-  - word: "jeść"
-    translation: "есть; принимать пищу"
-    ipa: "/jɛɕt͡ɕ/"
-    pos: verb
-    tags: [a1, verb, food, worksheet]
-    sources: [worksheet_food_exercises_2026_11_23]
-    nuance: "Настоящее время: jem, jesz, je, jemy, jecie, jedzą."
-    example: "Jemy zupę. — Мы едим суп."
   - word: "pierwszy"
     translation: "первый"
     ipa: "/ˈpjɛrfʂɨ/"
