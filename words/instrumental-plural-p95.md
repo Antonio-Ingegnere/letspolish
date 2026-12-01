@@ -115,8 +115,15 @@ entries:
     translation: отдыхать
     ipa: "/ɔt.pɔˈt͡ʂɨ.vat͡ɕ/"
     pos: verb
-    tags: [a1, verb]
-    sources: [workbook_p95]
+    tags: [a1, verb, b1, b1_core]
+    sources: [workbook_p95, b1_verb_curriculum_2026_12_01]
+    present:
+      ja: "odpoczywam"
+      ty: "odpoczywasz"
+      on_ona_ono: "odpoczywa"
+      my: "odpoczywamy"
+      wy: "odpoczywacie"
+      oni_one: "odpoczywają"
   - word: morze
     translation: море
     ipa: "/ˈmɔ.ʐɛ/"
