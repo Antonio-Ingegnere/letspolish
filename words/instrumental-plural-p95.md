@@ -23,57 +23,6 @@ entries:
     tags: [a1, noun, person, instrumental]
     sources: [workbook_p95]
     nuance: "narzędnik liczby mnogiej: królami"
-  - word: poeta
-    translation: поэт
-    ipa: "/pɔˈɛ.ta/"
-    pos: noun
-    gender: m
-    tags: [a1, noun, profession]
-    sources: [workbook_p95]
-  - word: poetka
-    translation: поэтесса
-    ipa: "/pɔˈɛt.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession, instrumental]
-    sources: [workbook_p95]
-    nuance: "narzędnik liczby mnogiej: poetkami"
-  - word: malarka
-    translation: художница
-    ipa: "/maˈlar.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p95]
-  - word: pianistka
-    translation: пианистка
-    ipa: "/pʲaˈɲist.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p95]
-  - word: pisarka
-    translation: писательница
-    ipa: "/pʲiˈsar.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p95]
-  - word: piosenkarka
-    translation: певица
-    ipa: "/pʲɔ.sɛnˈkar.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession, instrumental]
-    sources: [workbook_p95]
-    nuance: "narzędnik liczby mnogiej: piosenkarkami"
-  - word: dziennikarka
-    translation: журналистка
-    ipa: "/d͡ʑɛn.ɲiˈkar.ka/"
-    pos: noun
-    gender: f
-    tags: [a1, noun, profession]
-    sources: [workbook_p95]
   - word: święto
     translation: праздник
     ipa: "/ˈɕfjɛn.tɔ/"
@@ -124,25 +73,11 @@ entries:
       my: "odpoczywamy"
       wy: "odpoczywacie"
       oni_one: "odpoczywają"
-  - word: morze
-    translation: море
-    ipa: "/ˈmɔ.ʐɛ/"
-    pos: noun
-    gender: n
-    tags: [a1, noun, place]
-    sources: [workbook_p95]
   - word: prośba
     translation: просьба
     ipa: "/ˈprɔʑ.ba/"
     pos: noun
     gender: f
-    tags: [a1, noun]
-    sources: [workbook_p95]
-  - word: pytanie
-    translation: вопрос
-    ipa: "/pɨˈta.ɲɛ/"
-    pos: noun
-    gender: n
     tags: [a1, noun]
     sources: [workbook_p95]
   - word: Tatry
