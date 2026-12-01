@@ -10,7 +10,7 @@ One lexical note generates five vocabulary training cards:
 4. Polish audio → type Polish (dictation)
 5. Polish audio → type Russian (listening comprehension)
 
-Verb entries can also contain a `present` conjugation map. For such a verb the builder automatically adds six typed present-tense drills: `ja`, `ty`, `on/ona/ono`, `my`, `wy`, `oni/one`.
+Verb entries can contain a `present` (imperfective verb) or `future` (perfective verb) conjugation map. Each complete map generates six typed drills: `ja`, `ty`, `on/ona/ono`, `my`, `wy`, `oni/one`. The two tenses use separate models: perfective simple-future forms are never labelled as present tense.
 
 The build script generates an `.apkg` deck from Markdown files in `words/`.
 
@@ -118,6 +118,34 @@ mieszkać · oni / one → [type: mieszkają]
 ```
 
 These cards use the separate `LetsPolish Present Conjugation v1` note model and receive the `grammar` and `present_conjugation` tags, so they can be filtered independently in Anki.
+
+## B1 verb learning set (2026-12-01)
+
+- `words/b1-verbs-2026-12-01.md` — new lemmas from the 152-verb core list, with six-person conjugation maps.
+- `words/b1-perfective-verbs-2026-12-01.md` — additions from 30 aspect pairs and their future-simple forms.
+- `words/b1-verb-government-2026-12-01.md` — six case-governance expressions.
+- Previously existing verbs were updated **in place** with conjugation data and `b1` tags; no new duplicate canonical entries were introduced.
+- `aspect` and `aspect_pair` link the two aspects on the back of vocabulary cards.
+- Imperfective verbs carry `present`; perfective verbs carry `future`. The latter create cards tagged `future_conjugation`, not `present_conjugation`.
+
+An example of a perfective verb:
+
+```yaml
+- word: zrobić
+  translation: сделать
+  pos: verb
+  aspect: perfective
+  aspect_pair: robić
+  future:
+    ja: zrobię
+    ty: zrobisz
+    on_ona_ono: zrobi
+    my: zrobimy
+    wy: zrobicie
+    oni_one: zrobią
+```
+
+Filter Anki cards by `present_conjugation`, `future_conjugation`, or `b1` tags. The complete B1 verb set adds six-person production drills for each conjugatable lemma.
 
 ## Audio via HyperTTS
 
