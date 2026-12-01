@@ -163,7 +163,8 @@ entries:
       my: jemy
       wy: jecie
       oni_one: jedzą
-
+    aspect: imperfective
+    aspect_pair: "zjeść"
   - word: woleć
     translation: предпочитать
     pos: verb
@@ -235,6 +236,8 @@ entries:
       my: "pijemy"
       wy: "pijecie"
       oni_one: "piją"
+    aspect: imperfective
+    aspect_pair: "wypić"
   - word: bić
     translation: бить; ударять
     ipa: "/bit͡ɕ/"
