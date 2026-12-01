@@ -18,36 +18,6 @@ entries:
     gender: f
     tags: [a1, noun, object]
     sources: [workbook_p87]
-  - word: długopis
-    translation: ручка
-    pos: noun
-    gender: m
-    tags: [a1, noun, object]
-    sources: [workbook_p87]
-  - word: autobus
-    translation: автобус
-    pos: noun
-    gender: m
-    tags: [a1, noun, transport]
-    sources: [workbook_p87]
-  - word: pociąg
-    translation: поезд
-    pos: noun
-    gender: m
-    tags: [a1, noun, transport]
-    sources: [workbook_p87]
-  - word: samolot
-    translation: самолёт
-    pos: noun
-    gender: m
-    tags: [a1, noun, transport]
-    sources: [workbook_p87]
-  - word: taksówka
-    translation: такси
-    pos: noun
-    gender: f
-    tags: [a1, noun, transport]
-    sources: [workbook_p87]
   - word: winda
     translation: лифт
     pos: noun
