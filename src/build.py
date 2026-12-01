@@ -158,7 +158,17 @@ def normalize_entry(raw: dict, source_body: str = "", source_file: str = "") -> 
     audio_name = str(raw.get("audio", "") or "").strip()
     audio_field = f"[sound:{audio_name}]" if audio_name else ""
 
-    nuance = raw.get("nuance", "")
+    nuance = raw.get("nuance", "") or ""
+    aspect_partner = str(raw.get("aspect_pair", "") or "").strip()
+    if aspect_partner:
+        aspect_label = {
+            "imperfective": "niedokonany",
+            "perfective": "dokonany",
+        }.get(str(raw.get("aspect", "")), "")
+        nuance = (
+            f"{nuance}\n\n"
+            f"Видовая пара ({aspect_label}): {word} ↔ {aspect_partner}."
+        ).strip()
     example = raw.get("example", "")
     if source_body.strip() and not nuance and not example:
         nuance = source_body.strip()
