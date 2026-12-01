@@ -22,13 +22,6 @@ entries:
     gender: f
     tags: [a1, noun, travel]
     sources: [workbook_p96]
-  - word: film
-    translation: фильм
-    ipa: "/film/"
-    pos: noun
-    gender: m
-    tags: [a1, noun]
-    sources: [workbook_p96]
   - word: wiersz
     translation: стихотворение
     ipa: "/vjɛrʂ/"
@@ -107,13 +100,6 @@ entries:
     pos: noun
     gender: f
     tags: [a1, noun, game]
-    sources: [workbook_p96]
-  - word: balon
-    translation: воздушный шар; шар
-    ipa: "/ˈba.lɔn/"
-    pos: noun
-    gender: m
-    tags: [a1, noun]
     sources: [workbook_p96]
   - word: podróż
     translation: путешествие
