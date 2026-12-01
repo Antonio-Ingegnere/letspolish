@@ -105,6 +105,8 @@ entries:
       my: "czytamy"
       wy: "czytacie"
       oni_one: "czytają"
+    aspect: imperfective
+    aspect_pair: "przeczytać"
   - word: dziewczyna
     translation: девушка; девочка
     ipa: "/d͡ʑɛfˈt͡ʂɨna/"
