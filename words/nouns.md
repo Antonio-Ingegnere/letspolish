@@ -508,6 +508,15 @@ entries:
     gender: f
     tags: [a1, noun, profession]
     sources: [workbook_p85]
+  - word: żeberko
+    translation: рёбрышко
+    ipa: "/ʐɛˈbɛr.kɔ/"
+    pos: noun
+    gender: n
+    tags: [a1, noun, food]
+    sources: [conversation]
+    nuance: "Мн. ч. żeberka — рёбрышки; dopełniacz мн. ч. żeberek; narzędnik мн. ч. żeberkami."
+    example: "Poproszę żeberka wieprzowe."
 ---
 
 # Nouns
