@@ -233,6 +233,11 @@ entries:
     pos: expression
     tags: [a1, expression, answer, how_are_you]
     sources: [topic_how_are_you]
+  - word: "włosy anielskie"
+    translation: "ангельские волосы; тонкая ёлочная мишура"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
 ---
 
 # Expressions
