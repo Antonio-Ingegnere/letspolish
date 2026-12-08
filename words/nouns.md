@@ -517,6 +517,27 @@ entries:
     sources: [conversation]
     nuance: "Мн. ч. żeberka — рёбрышки; dopełniacz мн. ч. żeberek; narzędnik мн. ч. żeberkami."
     example: "Poproszę żeberka wieprzowe."
+  - word: "stajenka"
+    translation: "маленькая конюшня; хлев"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+    nuance: "w stajence — в хлеву"
+  - word: "bombka"
+    translation: "ёлочный шар"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+    nuance: "Мн. ч. bombki"
+  - word: "ozdoba"
+    translation: "украшение"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+    nuance: "Мн. ч. ozdoby"
 ---
 
 # Nouns
