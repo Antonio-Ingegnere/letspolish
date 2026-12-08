@@ -94,6 +94,26 @@ entries:
     sources: [t1_1b]
     nuance: "Сравнительная степень от prosto — просто."
     example: "Powiedz to prościej. — Скажи это проще."
+  - word: "zwykle"
+    translation: "обычно; как правило"
+    pos: adverb
+    tags: [a2, adverb]
+    sources: [conversation]
+  - word: "wcześniej"
+    translation: "раньше; ранее"
+    pos: adverb
+    tags: [a2, adverb]
+    sources: [conversation]
+  - word: "własnoręcznie"
+    translation: "собственноручно; своими руками"
+    pos: adverb
+    tags: [a2, adverb]
+    sources: [conversation]
+  - word: "czyli"
+    translation: "то есть; значит"
+    pos: conjunction
+    tags: [a2, conjunction]
+    sources: [conversation]
 ---
 
 # Adverbs and function words
