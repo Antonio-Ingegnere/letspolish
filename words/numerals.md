@@ -30,6 +30,12 @@ entries:
     pos: numeral
     tags: [a1, numeral, pronunciation]
     sources: [alphabet_p8]
+  - word: "wiele"
+    translation: "много"
+    pos: numeral
+    tags: [a2, numeral]
+    sources: [conversation]
+    nuance: "Wielu — форма для мужского личного рода: wielu ludzi; wiele kobiet."
 ---
 
 # Numerals
