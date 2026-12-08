@@ -266,6 +266,45 @@ entries:
     tags: [a1, verb, pronunciation]
     sources: [t2_1b]
     example: "Kosić trawę. — Косить траву."
+  - word: "upamiętniać"
+    translation: "увековечивать память"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Upamiętnia — увековечивает память."
+    present:
+      ja: "upamiętniam"
+      ty: "upamiętniasz"
+      on_ona_ono: "upamiętnia"
+      my: "upamiętniamy"
+      wy: "upamiętniacie"
+      oni_one: "upamiętniają"
+  - word: "sprzątać"
+    translation: "убирать; наводить порядок"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Sprzątamy mieszkanie."
+    present:
+      ja: "sprzątam"
+      ty: "sprzątasz"
+      on_ona_ono: "sprząta"
+      my: "sprzątamy"
+      wy: "sprzątacie"
+      oni_one: "sprzątają"
+  - word: "ubierać"
+    translation: "одевать; наряжать"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Ubieramy choinkę. Ubierać się — одеваться."
+    present:
+      ja: "ubieram"
+      ty: "ubierasz"
+      on_ona_ono: "ubiera"
+      my: "ubieramy"
+      wy: "ubieracie"
+      oni_one: "ubierają"
 ---
 
 # Verbs
