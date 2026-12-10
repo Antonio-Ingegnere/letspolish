@@ -305,6 +305,60 @@ entries:
       my: "ubieramy"
       wy: "ubieracie"
       oni_one: "ubierają"
+  - word: "lecieć"
+    translation: "лететь"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Lecą — они летят."
+    present:
+      ja: "lecę"
+      ty: "lecisz"
+      on_ona_ono: "leci"
+      my: "lecimy"
+      wy: "lecicie"
+      oni_one: "lecą"
+  - word: "fermentować"
+    translation: "бродить; ферментироваться"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Wino fermentuje."
+    present:
+      ja: "fermentuję"
+      ty: "fermentujesz"
+      on_ona_ono: "fermentuje"
+      my: "fermentujemy"
+      wy: "fermentujecie"
+      oni_one: "fermentują"
+  - word: "pojawiać się"
+    translation: "появляться"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Несовершенный вид."
+    present:
+      ja: "pojawiam się"
+      ty: "pojawiasz się"
+      on_ona_ono: "pojawia się"
+      my: "pojawiamy się"
+      wy: "pojawiacie się"
+      oni_one: "pojawiają się"
+  - word: "pojawić się"
+    translation: "появиться; возникнуть"
+    pos: verb
+    tags: [a2, verb]
+    sources: [conversation]
+    nuance: "Совершенный вид."
+    aspect: perfective
+    aspect_pair: "pojawiać się"
+    future:
+      ja: "pojawię się"
+      ty: "pojawisz się"
+      on_ona_ono: "pojawi się"
+      my: "pojawimy się"
+      wy: "pojawicie się"
+      oni_one: "pojawią się"
 ---
 
 # Verbs
