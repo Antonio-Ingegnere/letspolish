@@ -114,6 +114,11 @@ entries:
     pos: conjunction
     tags: [a2, conjunction]
     sources: [conversation]
+  - word: "niezwykle"
+    translation: "необычайно; чрезвычайно"
+    pos: adverb
+    tags: [a2, adverb]
+    sources: [conversation]
 ---
 
 # Adverbs and function words
