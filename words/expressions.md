@@ -238,6 +238,26 @@ entries:
     pos: expression
     tags: [a2, expression]
     sources: [conversation]
+  - word: "szopka noworoczna"
+    translation: "новогоднее сатирическое представление"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "sałatka jarzynowa"
+    translation: "овощной салат; польский аналог оливье"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "fermentacja wina"
+    translation: "брожение вина"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "składać życzenia"
+    translation: "поздравлять; высказывать пожелания"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
 ---
 
 # Expressions
