@@ -538,6 +538,62 @@ entries:
     tags: [a2, noun]
     sources: [conversation]
     nuance: "Мн. ч. ozdoby"
+  - word: "wieniec"
+    translation: "венок"
+    pos: noun
+    gender: m
+    tags: [a2, noun]
+    sources: [conversation]
+    nuance: "wieńce — венки"
+  - word: "szopka"
+    translation: "вертеп; маленький сарай"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "życzenie"
+    translation: "пожелание; желание"
+    pos: noun
+    gender: n
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "fermentacja"
+    translation: "брожение; ферментация"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "wydarzenie"
+    translation: "событие; мероприятие"
+    pos: noun
+    gender: n
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "mróz"
+    translation: "мороз"
+    pos: noun
+    gender: m
+    tags: [a2, noun]
+    sources: [conversation]
+    nuance: "Мн. ч. mrozy"
+  - word: "micha"
+    translation: "большая миска; тазик"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "kraina"
+    translation: "край; область; сказочная земля"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "kraj"
+    translation: "страна; край"
+    pos: noun
+    gender: m
+    tags: [a2, noun]
+    sources: [conversation]
 ---
 
 # Nouns
