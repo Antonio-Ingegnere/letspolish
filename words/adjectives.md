@@ -321,6 +321,12 @@ entries:
     pos: adjective_form
     tags: [a1, adjective]
     sources: [lesson_2026_10_20]
+  - word: "uroczysty"
+    translation: "торжественный"
+    pos: adjective
+    tags: [a2, adjective]
+    sources: [conversation]
+    nuance: "uroczysta kolacja — торжественный ужин"
 ---
 
 # Adjectives
