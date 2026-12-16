@@ -327,6 +327,11 @@ entries:
     tags: [a2, adjective]
     sources: [conversation]
     nuance: "uroczysta kolacja — торжественный ужин"
+  - word: "dostępny"
+    translation: "доступный"
+    pos: adjective
+    tags: [a2, adjective]
+    sources: [conversation]
 ---
 
 # Adjectives
