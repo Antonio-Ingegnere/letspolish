@@ -258,6 +258,56 @@ entries:
     pos: expression
     tags: [a2, expression]
     sources: [conversation]
+  - word: "lampka wina"
+    translation: "бокал вина"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "karafka wina"
+    translation: "графин вина"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "wino domowe"
+    translation: "домашнее вино"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "butelka wina"
+    translation: "бутылка вина"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "wino białe"
+    translation: "белое вино"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "wino czerwone"
+    translation: "красное вино"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "wino różowe"
+    translation: "розовое вино"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "grzane wino"
+    translation: "горячее вино; глинтвейн"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "dostępne sezonowo"
+    translation: "доступно сезонно"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
+  - word: "siła wyższa"
+    translation: "форс-мажор; непреодолимая сила"
+    pos: expression
+    tags: [a2, expression]
+    sources: [conversation]
 ---
 
 # Expressions
