@@ -119,6 +119,11 @@ entries:
     pos: adverb
     tags: [a2, adverb]
     sources: [conversation]
+  - word: "sezonowo"
+    translation: "сезонно"
+    pos: adverb
+    tags: [a2, adverb]
+    sources: [conversation]
 ---
 
 # Adverbs and function words
