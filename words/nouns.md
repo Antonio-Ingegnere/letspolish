@@ -594,6 +594,42 @@ entries:
     gender: m
     tags: [a2, noun]
     sources: [conversation]
+  - word: "lampka"
+    translation: "бокал (вина); маленькая лампа"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "karafka"
+    translation: "графин"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "butelka"
+    translation: "бутылка"
+    pos: noun
+    gender: f
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "grzaniec"
+    translation: "глинтвейн; горячий алкогольный напиток"
+    pos: noun
+    gender: m
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "jamnik"
+    translation: "такса"
+    pos: noun
+    gender: m
+    tags: [a2, noun]
+    sources: [conversation]
+  - word: "wino"
+    translation: "вино"
+    pos: noun
+    gender: n
+    tags: [a2, noun]
+    sources: [conversation]
 ---
 
 # Nouns
